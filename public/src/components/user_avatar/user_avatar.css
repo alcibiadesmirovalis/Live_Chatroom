@@ -1,0 +1,41 @@
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    aspect-ratio: 1/1;  /* Ensure perfect square */
+    border-radius: 50%;  /* Make it circular */
+    overflow: hidden;
+    background-color: #3498db;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    user-select: none;
+    flex-shrink: 0; /* Prevent avatar from shrinking */
+}
+
+/* Remove any margin that might affect the shape */
+.message-avatar .user-avatar {
+    margin: 0;
+    min-width: 40px; /* Ensure minimum width */
+}
+
+.avatar-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatar-fallback {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    background-color: #3498db;
+}
